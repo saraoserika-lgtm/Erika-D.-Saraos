@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PinBoard</title><link rel="stylesheet" href="style.css">
+<header><span class="logo">PinBoard</span><form onsubmit="return false"><input id="search" placeholder="Search pins"></form>
+<nav id="nav" hidden><a href="#" id="home">Home</a><a href="#" id="savedLink">Saved</a><a href="#" id="logout">Log out</a></nav></header>
+<main>
+<form class="box" id="auth"><h1>Welcome</h1><p id="msg"></p>
+<input id="user" placeholder="Username" required minlength="3"><input id="pass" type="password" placeholder="Password" required minlength="6">
+<button value="login">Log in</button><button class="alt" value="register">Create account</button></form>
+<div id="app" hidden>
+<details><summary>+ Add your own pin</summary><form class="box" id="add"><input type="file" id="file" accept="image/*" required><input id="title" placeholder="Title" required><textarea id="desc" placeholder="Description"></textarea><button>Add pin</button></form></details>
+<p class="empty" id="empty">No pins here yet.</p><div class="grid" id="grid"></div></div>
+</main>
+<dialog id="view"></dialog>
+<script src="app.js"></script>
